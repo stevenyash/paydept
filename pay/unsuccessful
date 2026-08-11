@@ -1,0 +1,856 @@
+
+
+=================18-03-2023 09:18:53=================
+{"Body":{"stkCallback":{"MerchantRequestID":"101024-99255260-2","CheckoutRequestID":"ws_CO_18032023121835570722310358","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================18-03-2023 19:20:46=================
+{"Body":{"stkCallback":{"MerchantRequestID":"25698-100598031-1","CheckoutRequestID":"ws_CO_18032023222012147722310358","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================19-03-2023 16:59:45=================
+{"Body":{"stkCallback":{"MerchantRequestID":"17917-25040675-1","CheckoutRequestID":"ws_CO_19032023195902200722310358","ResultCode":2001,"ResultDesc":"The initiator information is invalid."}}}
+
+=================21-03-2023 07:04:13=================
+{"Body":{"stkCallback":{"MerchantRequestID":"17907-30034530-1","CheckoutRequestID":"ws_CO_21032023100333085721850599","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================21-03-2023 09:40:54=================
+{"Body":{"stkCallback":{"MerchantRequestID":"17904-30528925-1","CheckoutRequestID":"ws_CO_21032023124021284700371099","ResultCode":2001,"ResultDesc":"The initiator information is invalid."}}}
+
+=================23-03-2023 12:35:53=================
+{"Body":{"stkCallback":{"MerchantRequestID":"5121-5651137-1","CheckoutRequestID":"ws_CO_23032023153514133722310358","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================29-03-2023 09:11:08=================
+{"Body":{"stkCallback":{"MerchantRequestID":"9422-26037553-1","CheckoutRequestID":"ws_CO_29032023121040347711897475","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================29-03-2023 12:00:44=================
+{"Body":{"stkCallback":{"MerchantRequestID":"39309-25586719-1","CheckoutRequestID":"ws_CO_29032023150035694721850599","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================31-03-2023 16:16:16=================
+{"Body":{"stkCallback":{"MerchantRequestID":"3794-35844402-1","CheckoutRequestID":"ws_CO_31032023191616081759872231","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================01-04-2023 11:11:07=================
+{"Body":{"stkCallback":{"MerchantRequestID":"24458-151456959-1","CheckoutRequestID":"ws_CO_01042023141038773722310358","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================01-04-2023 16:12:38=================
+{"Body":{"stkCallback":{"MerchantRequestID":"20794-39349508-1","CheckoutRequestID":"ws_CO_01042023191204150721707436","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================01-04-2023 16:12:48=================
+{"Body":{"stkCallback":{"MerchantRequestID":"3801-40112412-1","CheckoutRequestID":"ws_CO_01042023191248047721707436","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================01-04-2023 16:13:14=================
+{"Body":{"stkCallback":{"MerchantRequestID":"3799-40114364-1","CheckoutRequestID":"ws_CO_01042023191307614721707436","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================01-04-2023 17:36:44=================
+{"Body":{"stkCallback":{"MerchantRequestID":"24471-153197987-2","CheckoutRequestID":"ws_CO_01042023203639737795688171","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================01-04-2023 17:39:40=================
+{"Body":{"stkCallback":{"MerchantRequestID":"5140-40607661-1","CheckoutRequestID":"ws_CO_01042023203932252717758400","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================01-04-2023 17:45:00=================
+{"Body":{"stkCallback":{"MerchantRequestID":"9424-39787248-1","CheckoutRequestID":"ws_CO_01042023204453096795688171","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================01-04-2023 17:48:15=================
+{"Body":{"stkCallback":{"MerchantRequestID":"20807-39804956-1","CheckoutRequestID":"ws_CO_01042023204742941743525184","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================01-04-2023 17:48:30=================
+{"Body":{"stkCallback":{"MerchantRequestID":"27700-39393058-1","CheckoutRequestID":"ws_CO_01042023204822551743525184","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================01-04-2023 17:49:36=================
+{"Body":{"stkCallback":{"MerchantRequestID":"5805-40526904-2","CheckoutRequestID":"ws_CO_01042023204902743710437248","ResultCode":2001,"ResultDesc":"The initiator information is invalid."}}}
+
+=================01-04-2023 18:11:31=================
+{"Body":{"stkCallback":{"MerchantRequestID":"20783-39899480-1","CheckoutRequestID":"ws_CO_01042023211101827701450311","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================02-04-2023 05:48:35=================
+{"Body":{"stkCallback":{"MerchantRequestID":"39315-39973386-1","CheckoutRequestID":"ws_CO_02042023084813803721850599","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================02-04-2023 06:01:43=================
+{"Body":{"stkCallback":{"MerchantRequestID":"39316-40003041-1","CheckoutRequestID":"ws_CO_02042023090049802721850599","ResultCode":2001,"ResultDesc":"The initiator information is invalid."}}}
+
+=================02-04-2023 06:03:40=================
+{"Body":{"stkCallback":{"MerchantRequestID":"51730-40010595-1","CheckoutRequestID":"ws_CO_02042023090325206721850599","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================02-04-2023 06:06:31=================
+{"Body":{"stkCallback":{"MerchantRequestID":"17896-41014726-2","CheckoutRequestID":"ws_CO_02042023090606827721850599","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================02-04-2023 06:11:22=================
+{"Body":{"stkCallback":{"MerchantRequestID":"37395-151960395-2","CheckoutRequestID":"ws_CO_02042023091106079721850599","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================02-04-2023 06:12:24=================
+{"Body":{"stkCallback":{"MerchantRequestID":"24448-154570984-1","CheckoutRequestID":"ws_CO_02042023091221459721850599","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================02-04-2023 06:17:51=================
+{"Body":{"stkCallback":{"MerchantRequestID":"7436-41118717-1","CheckoutRequestID":"ws_CO_02042023091748347721850599","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================02-04-2023 06:18:31=================
+{"Body":{"stkCallback":{"MerchantRequestID":"37396-151978484-2","CheckoutRequestID":"ws_CO_02042023091821804721850599","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================02-04-2023 06:18:48=================
+{"Body":{"stkCallback":{"MerchantRequestID":"20793-41046338-1","CheckoutRequestID":"ws_CO_02042023091845509721850599","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================02-04-2023 06:19:32=================
+{"Body":{"stkCallback":{"MerchantRequestID":"5139-41918577-1","CheckoutRequestID":"ws_CO_02042023091933833721850599","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================02-04-2023 06:21:43=================
+{"Body":{"stkCallback":{"MerchantRequestID":"3801-41846981-1","CheckoutRequestID":"ws_CO_02042023092114352721850599","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================02-04-2023 06:22:27=================
+{"Body":{"stkCallback":{"MerchantRequestID":"5121-41925622-1","CheckoutRequestID":"ws_CO_02042023092223682721850599","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================02-04-2023 06:22:45=================
+{"Body":{"stkCallback":{"MerchantRequestID":"24462-154597629-2","CheckoutRequestID":"ws_CO_02042023092245694721850599","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================02-04-2023 06:24:52=================
+{"Body":{"stkCallback":{"MerchantRequestID":"39319-40061902-2","CheckoutRequestID":"ws_CO_02042023092452851721850599","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================02-04-2023 06:26:51=================
+{"Body":{"stkCallback":{"MerchantRequestID":"27708-40708653-1","CheckoutRequestID":"ws_CO_02042023092651083721850599","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================02-04-2023 06:30:30=================
+{"Body":{"stkCallback":{"MerchantRequestID":"27703-40718064-1","CheckoutRequestID":"ws_CO_02042023093031689721850599","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================02-04-2023 08:00:28=================
+{"Body":{"stkCallback":{"MerchantRequestID":"24467-154862779-1","CheckoutRequestID":"ws_CO_02042023110013191722310358","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================02-04-2023 08:01:37=================
+{"Body":{"stkCallback":{"MerchantRequestID":"27702-40959766-1","CheckoutRequestID":"ws_CO_02042023110108479722310358","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================02-04-2023 08:20:02=================
+{"Body":{"stkCallback":{"MerchantRequestID":"3804-42161103-1","CheckoutRequestID":"ws_CO_02042023111950697721850599","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================02-04-2023 08:27:32=================
+{"Body":{"stkCallback":{"MerchantRequestID":"51735-40386730-1","CheckoutRequestID":"ws_CO_02042023112703940722310358","ResultCode":2001,"ResultDesc":"The initiator information is invalid."}}}
+
+=================02-04-2023 08:33:16=================
+{"Body":{"stkCallback":{"MerchantRequestID":"51732-40402709-1","CheckoutRequestID":"ws_CO_02042023113247740706447656","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================02-04-2023 08:51:11=================
+{"Body":{"stkCallback":{"MerchantRequestID":"7442-41522436-1","CheckoutRequestID":"ws_CO_02042023115047039722310358","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================02-04-2023 10:38:47=================
+{"Body":{"stkCallback":{"MerchantRequestID":"27702-41435583-1","CheckoutRequestID":"ws_CO_02042023133847851722310358","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================02-04-2023 11:26:39=================
+{"Body":{"stkCallback":{"MerchantRequestID":"37387-152889261-1","CheckoutRequestID":"ws_CO_02042023142637861721850599","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================03-04-2023 17:44:33=================
+{"Body":{"stkCallback":{"MerchantRequestID":"61816-153170383-1","CheckoutRequestID":"ws_CO_03042023204420862720493636","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================03-04-2023 18:05:21=================
+{"Body":{"stkCallback":{"MerchantRequestID":"5113-48012121-1","CheckoutRequestID":"ws_CO_03042023210449489721616648","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================03-04-2023 19:02:11=================
+{"Body":{"stkCallback":{"MerchantRequestID":"9432-47276771-1","CheckoutRequestID":"ws_CO_03042023220158575706030202","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================03-04-2023 19:41:41=================
+{"Body":{"stkCallback":{"MerchantRequestID":"120607-46325125-1","CheckoutRequestID":"ws_CO_03042023224107754715741672","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================03-04-2023 19:51:41=================
+{"Body":{"stkCallback":{"MerchantRequestID":"27708-47147160-1","CheckoutRequestID":"ws_CO_03042023225121494721556025","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================03-04-2023 20:06:01=================
+{"Body":{"stkCallback":{"MerchantRequestID":"94562-153338233-1","CheckoutRequestID":"ws_CO_03042023230544408759552908","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================04-04-2023 00:00:37=================
+{"Body":{"stkCallback":{"MerchantRequestID":"61826-153823031-1","CheckoutRequestID":"ws_CO_04042023030012433722811285","ResultCode":2001,"ResultDesc":"The initiator information is invalid."}}}
+
+=================04-04-2023 05:42:32=================
+{"Body":{"stkCallback":{"MerchantRequestID":"77539-2398467-1","CheckoutRequestID":"ws_CO_04042023084159006722434486","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================04-04-2023 07:02:36=================
+{"Body":{"stkCallback":{"MerchantRequestID":"9419-48387978-1","CheckoutRequestID":"ws_CO_04042023100211507706829355","ResultCode":1,"ResultDesc":"The balance is insufficient for the transaction."}}}
+
+=================04-04-2023 07:45:49=================
+{"Body":{"stkCallback":{"MerchantRequestID":"77548-2766415-1","CheckoutRequestID":"ws_CO_04042023104547303734900042","ResultCode":2001,"ResultDesc":"The initiator information is invalid."}}}
+
+=================04-04-2023 07:57:42=================
+{"Body":{"stkCallback":{"MerchantRequestID":"39323-47554742-1","CheckoutRequestID":"ws_CO_04042023105731410724799758","ResultCode":2001,"ResultDesc":"The initiator information is invalid."}}}
+
+=================04-04-2023 09:48:26=================
+{"Body":{"stkCallback":{"MerchantRequestID":"94547-154750751-1","CheckoutRequestID":"ws_CO_04042023124755013701715157","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================04-04-2023 10:38:34=================
+{"Body":{"stkCallback":{"MerchantRequestID":"17900-48971690-1","CheckoutRequestID":"ws_CO_04042023133809206740701397","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================04-04-2023 14:13:08=================
+{"Body":{"stkCallback":{"MerchantRequestID":"127497-155879140-1","CheckoutRequestID":"ws_CO_04042023171250265722499841","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================04-04-2023 16:57:02=================
+{"Body":{"stkCallback":{"MerchantRequestID":"20803-50401132-1","CheckoutRequestID":"ws_CO_04042023195635442727705608","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================04-04-2023 18:34:55=================
+{"Body":{"stkCallback":{"MerchantRequestID":"30578-49772948-1","CheckoutRequestID":"ws_CO_04042023213444192714435442","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================04-04-2023 18:35:28=================
+{"Body":{"stkCallback":{"MerchantRequestID":"61822-157009645-1","CheckoutRequestID":"ws_CO_04042023213443070711110142","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================04-04-2023 18:42:03=================
+{"Body":{"stkCallback":{"MerchantRequestID":"39303-49957439-1","CheckoutRequestID":"ws_CO_04042023214144204759918647","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================04-04-2023 18:42:33=================
+{"Body":{"stkCallback":{"MerchantRequestID":"120608-49771873-1","CheckoutRequestID":"ws_CO_04042023214158012711110142","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================04-04-2023 20:36:57=================
+{"Body":{"stkCallback":{"MerchantRequestID":"93445-157015133-1","CheckoutRequestID":"ws_CO_04042023233641687743525184","ResultCode":1,"ResultDesc":"The balance is insufficient for the transaction."}}}
+
+=================05-04-2023 04:24:55=================
+{"Body":{"stkCallback":{"MerchantRequestID":"61822-157881352-1","CheckoutRequestID":"ws_CO_05042023072401866720881042","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================05-04-2023 07:44:16=================
+{"Body":{"stkCallback":{"MerchantRequestID":"7457-52363357-1","CheckoutRequestID":"ws_CO_05042023104404097745661175","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================05-04-2023 10:27:56=================
+{"Body":{"stkCallback":{"MerchantRequestID":"24450-166957499-1","CheckoutRequestID":"ws_CO_05042023132738281700650563","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================05-04-2023 10:28:48=================
+{"Body":{"stkCallback":{"MerchantRequestID":"5140-53916339-1","CheckoutRequestID":"ws_CO_05042023132815232700650563","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================05-04-2023 12:18:15=================
+{"Body":{"stkCallback":{"MerchantRequestID":"93445-158989176-1","CheckoutRequestID":"ws_CO_05042023151749650721850599","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================05-04-2023 21:04:18=================
+{"Body":{"stkCallback":{"MerchantRequestID":"20804-55157798-1","CheckoutRequestID":"ws_CO_06042023000410849721850599","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================05-04-2023 21:08:44=================
+{"Body":{"stkCallback":{"MerchantRequestID":"51732-54317480-1","CheckoutRequestID":"ws_CO_06042023000834123721850599","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================06-04-2023 13:57:39=================
+{"Body":{"stkCallback":{"MerchantRequestID":"94546-163272208-1","CheckoutRequestID":"ws_CO_06042023165707859722310358","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================06-04-2023 14:49:57=================
+{"Body":{"stkCallback":{"MerchantRequestID":"93452-163381200-1","CheckoutRequestID":"ws_CO_06042023174949056722878637","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================06-04-2023 15:20:31=================
+{"Body":{"stkCallback":{"MerchantRequestID":"27691-57836328-1","CheckoutRequestID":"ws_CO_06042023182015358722310358","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================08-04-2023 11:23:54=================
+{"Body":{"stkCallback":{"MerchantRequestID":"5119-65774346-1","CheckoutRequestID":"ws_CO_08042023142320561792938477","ResultCode":2001,"ResultDesc":"The initiator information is invalid."}}}
+
+=================09-04-2023 15:55:58=================
+{"Body":{"stkCallback":{"MerchantRequestID":"9418-69006804-1","CheckoutRequestID":"ws_CO_09042023185540766722210306","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================14-04-2023 14:40:16=================
+{"Body":{"stkCallback":{"MerchantRequestID":"120593-84683945-1","CheckoutRequestID":"ws_CO_14042023173943029721850599","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================14-04-2023 15:45:55=================
+{"Body":{"stkCallback":{"MerchantRequestID":"127498-192610169-1","CheckoutRequestID":"ws_CO_14042023184537381721850599","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================14-04-2023 16:17:16=================
+{"Body":{"stkCallback":{"MerchantRequestID":"9431-86955168-1","CheckoutRequestID":"ws_CO_14042023191705078722310358","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================23-04-2023 05:00:40=================
+{"Body":{"stkCallback":{"MerchantRequestID":"77550-75733513-1","CheckoutRequestID":"ws_CO_23042023080026198721707436","ResultCode":1,"ResultDesc":"The balance is insufficient for the transaction."}}}
+
+=================29-04-2023 09:57:03=================
+{"Body":{"stkCallback":{"MerchantRequestID":"25493-17656107-1","CheckoutRequestID":"ws_CO_29042023125630229721850599","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================29-04-2023 09:59:55=================
+{"Body":{"stkCallback":{"MerchantRequestID":"30560-139717924-1","CheckoutRequestID":"ws_CO_29042023125920867721850599","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================29-04-2023 10:04:55=================
+{"Body":{"stkCallback":{"MerchantRequestID":"70237-32816041-1","CheckoutRequestID":"ws_CO_29042023130443351721850599","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================29-04-2023 11:09:49=================
+{"Body":{"stkCallback":{"MerchantRequestID":"7427-143173000-1","CheckoutRequestID":"ws_CO_29042023140940826721850599","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================08-05-2023 11:29:39=================
+{"Body":{"stkCallback":{"MerchantRequestID":"10677-66322335-1","CheckoutRequestID":"ws_CO_08052023142927970722310358","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================10-05-2023 09:20:50=================
+{"Body":{"stkCallback":{"MerchantRequestID":"25618-4866392-1","CheckoutRequestID":"ws_CO_10052023122019096718140712","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================10-05-2023 09:24:33=================
+{"Body":{"stkCallback":{"MerchantRequestID":"72352-4959053-1","CheckoutRequestID":"ws_CO_10052023122431400718140712","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================10-05-2023 09:36:59=================
+{"Body":{"stkCallback":{"MerchantRequestID":"39323-186474683-1","CheckoutRequestID":"ws_CO_10052023123627178722310358","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================10-05-2023 10:38:34=================
+{"Body":{"stkCallback":{"MerchantRequestID":"2577-60207399-1","CheckoutRequestID":"ws_CO_10052023133801132721850599","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================10-05-2023 11:23:11=================
+{"Body":{"stkCallback":{"MerchantRequestID":"70239-76813721-1","CheckoutRequestID":"ws_CO_10052023142239568722310358","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================22-05-2023 19:06:35=================
+{"Body":{"stkCallback":{"MerchantRequestID":"21314-40986357-1","CheckoutRequestID":"ws_CO_22052023220633783722310358","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================28-05-2023 05:54:45=================
+{"Body":{"stkCallback":{"MerchantRequestID":"5754-11862469-1","CheckoutRequestID":"ws_CO_28052023085414090722310358","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================29-05-2023 08:47:56=================
+{"Body":{"stkCallback":{"MerchantRequestID":"120315-66342939-1","CheckoutRequestID":"ws_CO_29052023114725300718199141","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================29-05-2023 09:35:11=================
+{"Body":{"stkCallback":{"MerchantRequestID":"78573-37901019-1","CheckoutRequestID":"ws_CO_29052023123454898790757823","ResultCode":1,"ResultDesc":"The balance is insufficient for the transaction."}}}
+
+=================29-05-2023 09:40:39=================
+{"Body":{"stkCallback":{"MerchantRequestID":"70241-64212388-1","CheckoutRequestID":"ws_CO_29052023124007731722310358","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================29-05-2023 09:43:14=================
+{"Body":{"stkCallback":{"MerchantRequestID":"21319-64343054-1","CheckoutRequestID":"ws_CO_29052023124257434790757823","ResultCode":2001,"ResultDesc":"The initiator information is invalid."}}}
+
+=================29-05-2023 12:11:49=================
+{"Body":{"stkCallback":{"MerchantRequestID":"78555-38439846-1","CheckoutRequestID":"ws_CO_29052023151146993718199141","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================29-05-2023 12:12:10=================
+{"Body":{"stkCallback":{"MerchantRequestID":"78573-38439832-1","CheckoutRequestID":"ws_CO_29052023151146743718199141","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================31-05-2023 11:26:29=================
+{"Body":{"stkCallback":{"MerchantRequestID":"10480-73513170-1","CheckoutRequestID":"ws_CO_31052023142556187705011004","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================06-06-2023 09:06:26=================
+{"Body":{"stkCallback":{"MerchantRequestID":"12123-97353937-1","CheckoutRequestID":"ws_CO_06062023120603415758481499","ResultCode":2001,"ResultDesc":"The initiator information is invalid."}}}
+
+=================09-06-2023 10:49:03=================
+{"Body":{"stkCallback":{"MerchantRequestID":"103046-105728121-1","CheckoutRequestID":"ws_CO_09062023134844562700550591","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================09-06-2023 10:57:08=================
+{"Body":{"stkCallback":{"MerchantRequestID":"120321-111065054-1","CheckoutRequestID":"ws_CO_09062023135657334718222789","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================09-06-2023 11:45:52=================
+{"Body":{"stkCallback":{"MerchantRequestID":"70231-107258742-1","CheckoutRequestID":"ws_CO_09062023144544658741995255","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================09-06-2023 11:52:56=================
+{"Body":{"stkCallback":{"MerchantRequestID":"5748-59185207-1","CheckoutRequestID":"ws_CO_09062023145242895796716411","ResultCode":1,"ResultDesc":"The balance is insufficient for the transaction."}}}
+
+=================09-06-2023 16:07:05=================
+{"Body":{"stkCallback":{"MerchantRequestID":"11234-39358852-1","CheckoutRequestID":"ws_CO_09062023190642063716470202","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================09-06-2023 16:37:30=================
+{"Body":{"stkCallback":{"MerchantRequestID":"88598-107143631-1","CheckoutRequestID":"ws_CO_09062023193707772711689897","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================10-06-2023 03:45:44=================
+{"Body":{"stkCallback":{"MerchantRequestID":"20611-110628227-1","CheckoutRequestID":"ws_CO_10062023064513331721420514","ResultCode":2001,"ResultDesc":"The initiator information is invalid."}}}
+
+=================10-06-2023 17:53:44=================
+{"Body":{"stkCallback":{"MerchantRequestID":"103060-111492561-1","CheckoutRequestID":"ws_CO_10062023205326273729515062","ResultCode":1,"ResultDesc":"The balance is insufficient for the transaction."}}}
+
+=================19-06-2023 08:48:27=================
+{"Body":{"stkCallback":{"MerchantRequestID":"78568-119042624-1","CheckoutRequestID":"ws_CO_19062023114755569703697910","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================19-06-2023 12:09:07=================
+{"Body":{"stkCallback":{"MerchantRequestID":"20602-146723680-1","CheckoutRequestID":"ws_CO_19062023150905342707398448","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================19-06-2023 12:09:07=================
+{"Body":{"stkCallback":{"MerchantRequestID":"120310-151258169-1","CheckoutRequestID":"ws_CO_19062023150905275707398448","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================20-06-2023 23:15:05=================
+{"Body":{"stkCallback":{"MerchantRequestID":"120321-157204063-1","CheckoutRequestID":"ws_CO_21062023021452172722667783","ResultCode":1,"ResultDesc":"The balance is insufficient for the transaction."}}}
+
+=================22-06-2023 13:55:26=================
+{"Body":{"stkCallback":{"MerchantRequestID":"78566-131346359-1","CheckoutRequestID":"ws_CO_22062023165518290721350347","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================22-06-2023 17:34:35=================
+{"Body":{"stkCallback":{"MerchantRequestID":"21308-158790495-1","CheckoutRequestID":"ws_CO_22062023203421521708183793","ResultCode":2001,"ResultDesc":"The initiator information is invalid."}}}
+
+=================22-06-2023 17:36:04=================
+{"Body":{"stkCallback":{"MerchantRequestID":"20063-3114162-1","CheckoutRequestID":"ws_CO_22062023203553238743950279","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================22-06-2023 17:53:37=================
+{"Body":{"stkCallback":{"MerchantRequestID":"10900-11372542-1","CheckoutRequestID":"ws_CO_22062023205249555745767511","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================22-06-2023 17:53:52=================
+{"Body":{"stkCallback":{"MerchantRequestID":"10900-11372542-1","CheckoutRequestID":"ws_CO_22062023205249555745767511","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================23-06-2023 09:57:51=================
+{"Body":{"stkCallback":{"MerchantRequestID":"44402-69236252-1","CheckoutRequestID":"ws_CO_23062023125728961757794045","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================24-06-2023 12:22:20=================
+{"Body":{"stkCallback":{"MerchantRequestID":"10905-17939714-1","CheckoutRequestID":"ws_CO_24062023152218161705469572","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================28-06-2023 05:10:35=================
+{"Body":{"stkCallback":{"MerchantRequestID":"117730-179331533-1","CheckoutRequestID":"ws_CO_28062023081010026708010804","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================04-07-2023 12:35:45=================
+{"Body":{"stkCallback":{"MerchantRequestID":"101789-38939699-1","CheckoutRequestID":"ws_CO_04072023153534651714444593","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================06-07-2023 09:28:36=================
+{"Body":{"stkCallback":{"MerchantRequestID":"70240-215053924-1","CheckoutRequestID":"ws_CO_06072023122758579798572265","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================06-07-2023 09:29:33=================
+{"Body":{"stkCallback":{"MerchantRequestID":"17700-716138-1","CheckoutRequestID":"ws_CO_06072023122925041723220052","ResultCode":1,"ResultDesc":"The balance is insufficient for the transaction."}}}
+
+=================06-07-2023 09:48:00=================
+{"Body":{"stkCallback":{"MerchantRequestID":"78572-188845178-1","CheckoutRequestID":"ws_CO_06072023124738168798572265","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================11-07-2023 11:58:52=================
+{"Body":{"stkCallback":{"MerchantRequestID":"117731-235835655-1","CheckoutRequestID":"ws_CO_11072023145850123790541564","ResultCode":1025,"ResultDesc":"Error Occurred while sending push request"}}}
+
+=================11-07-2023 11:59:00=================
+{"Body":{"stkCallback":{"MerchantRequestID":"25014-90245861-1","CheckoutRequestID":"ws_CO_11072023145850014790541564","ResultCode":1,"ResultDesc":"The balance is insufficient for the transaction."}}}
+
+=================11-07-2023 12:44:17=================
+{"Body":{"stkCallback":{"MerchantRequestID":"36055-5759607-1","CheckoutRequestID":"ws_CO_11072023154409428723220052","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================12-07-2023 16:13:00=================
+{"Body":{"stkCallback":{"MerchantRequestID":"85874-153559497-1","CheckoutRequestID":"ws_CO_12072023191228931792239961","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================25-07-2023 20:04:16=================
+{"Body":{"stkCallback":{"MerchantRequestID":"23288-269008105-1","CheckoutRequestID":"ws_CO_25072023230406422741616891","ResultCode":1,"ResultDesc":"The balance is insufficient for the transaction."}}}
+
+=================27-07-2023 11:40:41=================
+{"Body":{"stkCallback":{"MerchantRequestID":"107677-12251151-1","CheckoutRequestID":"ws_CO_27072023143954772745479992","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================27-07-2023 11:41:46=================
+{"Body":{"stkCallback":{"MerchantRequestID":"83270-144143026-1","CheckoutRequestID":"ws_CO_27072023144044858717859399","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================27-07-2023 17:15:01=================
+{"Body":{"stkCallback":{"MerchantRequestID":"92052-79647599-1","CheckoutRequestID":"ws_CO_27072023201444154798279975","ResultCode":2001,"ResultDesc":"The initiator information is invalid."}}}
+
+=================27-07-2023 17:15:11=================
+{"Body":{"stkCallback":{"MerchantRequestID":"92052-79647599-1","CheckoutRequestID":"ws_CO_27072023201444154798279975","ResultCode":2001,"ResultDesc":"The initiator information is invalid."}}}
+
+=================01-08-2023 07:35:35=================
+{"Body":{"stkCallback":{"MerchantRequestID":"7608-74057111-1","CheckoutRequestID":"ws_CO_01082023103532769798715765","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================01-08-2023 10:04:23=================
+{"Body":{"stkCallback":{"MerchantRequestID":"32196-27253661-1","CheckoutRequestID":"ws_CO_01082023130414538707070386","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================01-08-2023 10:05:17=================
+{"Body":{"stkCallback":{"MerchantRequestID":"12145-362190246-1","CheckoutRequestID":"ws_CO_01082023130503071707070386","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================02-08-2023 06:27:38=================
+{"Body":{"stkCallback":{"MerchantRequestID":"83274-161686108-1","CheckoutRequestID":"ws_CO_02082023092713424707619124","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================08-08-2023 07:11:30=================
+{"Body":{"stkCallback":{"MerchantRequestID":"92037-115225214-1","CheckoutRequestID":"ws_CO_08082023101113801722795798","ResultCode":2001,"ResultDesc":"The initiator information is invalid."}}}
+
+=================16-08-2023 13:05:43=================
+{"Body":{"stkCallback":{"MerchantRequestID":"32177-72703034-1","CheckoutRequestID":"ws_CO_16082023160523787794536077","ResultCode":2001,"ResultDesc":"The initiator information is invalid."}}}
+
+=================23-08-2023 10:14:06=================
+{"Body":{"stkCallback":{"MerchantRequestID":"28691-93066777-1","CheckoutRequestID":"ws_CO_23082023131350101717859399","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================25-08-2023 08:20:52=================
+{"Body":{"stkCallback":{"MerchantRequestID":"26322-48132440-1","CheckoutRequestID":"ws_CO_25082023112044290795566040","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================25-08-2023 08:25:23=================
+{"Body":{"stkCallback":{"MerchantRequestID":"7609-145656232-1","CheckoutRequestID":"ws_CO_25082023112443528795566040","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================25-08-2023 09:02:09=================
+{"Body":{"stkCallback":{"MerchantRequestID":"7605-145749125-1","CheckoutRequestID":"ws_CO_25082023120137774795566040","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================29-08-2023 07:49:49=================
+{"Body":{"stkCallback":{"MerchantRequestID":"51797-57995904-1","CheckoutRequestID":"ws_CO_29082023104932970795566040","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================29-08-2023 07:53:44=================
+{"Body":{"stkCallback":{"MerchantRequestID":"55938-156043681-1","CheckoutRequestID":"ws_CO_29082023105342188795566040","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================29-08-2023 09:08:44=================
+{"Body":{"stkCallback":{"MerchantRequestID":"24712-81847186-1","CheckoutRequestID":"ws_CO_29082023120828302795566040","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================29-08-2023 09:09:13=================
+{"Body":{"stkCallback":{"MerchantRequestID":"65416-54150781-1","CheckoutRequestID":"ws_CO_29082023120838275714467995","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================29-08-2023 09:12:12=================
+{"Body":{"stkCallback":{"MerchantRequestID":"114131-140194243-1","CheckoutRequestID":"ws_CO_29082023121156201795566040","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================30-08-2023 14:55:53=================
+{"Body":{"stkCallback":{"MerchantRequestID":"23217-44457009-1","CheckoutRequestID":"ws_CO_30082023175520161743774483","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================19-09-2023 03:59:14=================
+{"Body":{"stkCallback":{"MerchantRequestID":"36043-215530200-1","CheckoutRequestID":"ws_CO_19092023065900704704104372","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================20-09-2023 08:19:41=================
+{"Body":{"stkCallback":{"MerchantRequestID":"56546-5803429-1","CheckoutRequestID":"ws_CO_20092023111928703722795798","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================24-09-2023 16:43:09=================
+{"Body":{"stkCallback":{"MerchantRequestID":"20579-37065066-1","CheckoutRequestID":"ws_CO_24092023194228678711395576","ResultCode":1,"ResultDesc":"The balance is insufficient for the transaction."}}}
+
+=================04-10-2023 16:27:20=================
+{"Body":{"stkCallback":{"MerchantRequestID":"24706-184770761-1","CheckoutRequestID":"ws_CO_04102023192630234703693978","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================04-10-2023 16:27:29=================
+{"Body":{"stkCallback":{"MerchantRequestID":"24706-184770761-1","CheckoutRequestID":"ws_CO_04102023192630234703693978","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================04-10-2023 16:29:15=================
+{"Body":{"stkCallback":{"MerchantRequestID":"29584-333014685-1","CheckoutRequestID":"ws_CO_04102023192816995114758788","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================04-10-2023 16:31:57=================
+{"Body":{"stkCallback":{"MerchantRequestID":"55487-38968351-1","CheckoutRequestID":"ws_CO_04102023193110062114758788","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================04-10-2023 16:32:12=================
+{"Body":{"stkCallback":{"MerchantRequestID":"55487-38968351-1","CheckoutRequestID":"ws_CO_04102023193110062114758788","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================04-10-2023 16:35:53=================
+{"Body":{"stkCallback":{"MerchantRequestID":"27956-118402690-1","CheckoutRequestID":"ws_CO_04102023193458941114758788","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================04-10-2023 16:39:19=================
+{"Body":{"stkCallback":{"MerchantRequestID":"27273-153290482-1","CheckoutRequestID":"ws_CO_04102023193845318114758788","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================04-10-2023 17:26:25=================
+{"Body":{"stkCallback":{"MerchantRequestID":"26646-114307438-1","CheckoutRequestID":"ws_CO_04102023202543111703693978","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================04-10-2023 17:26:35=================
+{"Body":{"stkCallback":{"MerchantRequestID":"26646-114307438-1","CheckoutRequestID":"ws_CO_04102023202543111703693978","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================08-10-2023 05:06:56=================
+{"Body":{"stkCallback":{"MerchantRequestID":"56544-49899081-1","CheckoutRequestID":"ws_CO_08102023080622772723946574","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================16-10-2023 11:24:09=================
+{"Body":{"stkCallback":{"MerchantRequestID":"54930-19533046-1","CheckoutRequestID":"ws_CO_16102023142335672714975986","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================17-10-2023 13:43:53=================
+{"Body":{"stkCallback":{"MerchantRequestID":"88573-29421432-1","CheckoutRequestID":"ws_CO_17102023164340525111579522","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================17-10-2023 13:43:53=================
+{"Body":{"stkCallback":{"MerchantRequestID":"88573-29421432-1","CheckoutRequestID":"ws_CO_17102023164340525111579522","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================28-10-2023 15:28:52=================
+{"Body":{"stkCallback":{"MerchantRequestID":"13045-5690059-1","CheckoutRequestID":"ws_CO_28102023182820072759810114","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================28-10-2023 15:37:42=================
+{"Body":{"stkCallback":{"MerchantRequestID":"32162-53272719-1","CheckoutRequestID":"ws_CO_28102023183707758759810114","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================28-10-2023 15:41:36=================
+{"Body":{"stkCallback":{"MerchantRequestID":"7616-315290296-1","CheckoutRequestID":"ws_CO_28102023184129173759810114","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================28-10-2023 15:49:02=================
+{"Body":{"stkCallback":{"MerchantRequestID":"23212-204552276-1","CheckoutRequestID":"ws_CO_28102023184829657759810114","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================06-03-2024 09:08:11=================
+{"Body":{"stkCallback":{"MerchantRequestID":"51dd-4635-bbb6-170aeb781b9287439629","CheckoutRequestID":"ws_CO_06032024120729418722462528","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================08-03-2024 05:35:44=================
+{"Body":{"stkCallback":{"MerchantRequestID":"1a32-4986-81f8-26dacfcbf00798634818","CheckoutRequestID":"ws_CO_08032024083530740721420514","ResultCode":1,"ResultDesc":"The balance is insufficient for the transaction."}}}
+
+=================09-03-2024 10:30:38=================
+{"Body":{"stkCallback":{"MerchantRequestID":"3fec-4d4e-8899-f6343499627467506571","CheckoutRequestID":"ws_CO_09032024132948745720421106","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================09-03-2024 10:31:14=================
+{"Body":{"stkCallback":{"MerchantRequestID":"847c-4573-85db-96a68dacad1967777951","CheckoutRequestID":"ws_CO_09032024133105227720421106","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================09-03-2024 11:08:59=================
+{"Body":{"stkCallback":{"MerchantRequestID":"b142-4f5f-b5fc-6567c8885b4c95980287","CheckoutRequestID":"ws_CO_09032024140837744721556025","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================10-03-2024 12:15:12=================
+{"Body":{"stkCallback":{"MerchantRequestID":"3fec-4d4e-8899-f6343499627469323693","CheckoutRequestID":"ws_CO_10032024151436734711471316","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================12-03-2024 16:11:18=================
+{"Body":{"stkCallback":{"MerchantRequestID":"db57-40e1-af85-2424fab5a2e678656967","CheckoutRequestID":"ws_CO_12032024191044921726309509","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================12-03-2024 16:11:33=================
+{"Body":{"stkCallback":{"MerchantRequestID":"db57-40e1-af85-2424fab5a2e678656967","CheckoutRequestID":"ws_CO_12032024191044921726309509","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================12-03-2024 16:23:22=================
+{"Body":{"stkCallback":{"MerchantRequestID":"db57-40e1-af85-2424fab5a2e678674572","CheckoutRequestID":"ws_CO_12032024192247578726309509","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================12-03-2024 16:23:37=================
+{"Body":{"stkCallback":{"MerchantRequestID":"db57-40e1-af85-2424fab5a2e678674572","CheckoutRequestID":"ws_CO_12032024192247578726309509","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================13-03-2024 04:23:44=================
+{"Body":{"stkCallback":{"MerchantRequestID":"f1e8-4d0f-a681-489d3f41589e111482669","CheckoutRequestID":"ws_CO_13032024072325386726309509","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================13-03-2024 08:38:57=================
+{"Body":{"stkCallback":{"MerchantRequestID":"b31f-4564-95fc-12ecddde605b79671104","CheckoutRequestID":"ws_CO_13032024113839244726309509","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================20-03-2024 10:42:12=================
+{"Body":{"stkCallback":{"MerchantRequestID":"3fec-4d4e-8899-f6343499627485953274","CheckoutRequestID":"ws_CO_20032024134157471720801789","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================21-03-2024 09:07:36=================
+{"Body":{"stkCallback":{"MerchantRequestID":"fdf3-4068-b0a9-6cfe5aaad5f396181563","CheckoutRequestID":"ws_CO_21032024120700161722310358","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================23-03-2024 00:17:01=================
+{"Body":{"stkCallback":{"MerchantRequestID":"fdf3-4068-b0a9-6cfe5aaad5f3101362756","CheckoutRequestID":"ws_CO_23032024031645416726309509","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================23-03-2024 00:17:05=================
+{"Body":{"stkCallback":{"MerchantRequestID":"847c-4573-85db-96a68dacad1995732038","CheckoutRequestID":"ws_CO_23032024031700707726309509","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================23-03-2024 00:18:48=================
+{"Body":{"stkCallback":{"MerchantRequestID":"847c-4573-85db-96a68dacad1995732970","CheckoutRequestID":"ws_CO_23032024031836392726309509","ResultCode":17,"ResultDesc":"Rule limited."}}}
+
+=================27-03-2024 13:28:25=================
+{"Body":{"stkCallback":{"MerchantRequestID":"6b35-466c-bec6-418f91c4479a114651335","CheckoutRequestID":"ws_CO_27032024162810629727861898","ResultCode":17,"ResultDesc":"Rule limited."}}}
+
+=================12-04-2024 15:34:59=================
+{"Body":{"stkCallback":{"MerchantRequestID":"3fec-4d4e-8899-f63434996274137118890","CheckoutRequestID":"ws_CO_12042024183445622711897475","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================08-05-2024 17:23:38=================
+{"Body":{"stkCallback":{"MerchantRequestID":"db57-40e1-af85-2424fab5a2e6203023483","CheckoutRequestID":"ws_CO_08052024202304440723719953","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================08-05-2024 17:27:39=================
+{"Body":{"stkCallback":{"MerchantRequestID":"db57-40e1-af85-2424fab5a2e6203034719","CheckoutRequestID":"ws_CO_08052024202705076715741672","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================11-05-2024 11:46:54=================
+{"Body":{"stkCallback":{"MerchantRequestID":"4009-4581-b58e-7473a3062b6627226349","CheckoutRequestID":"ws_CO_11052024144650055721850599","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================11-05-2024 11:48:37=================
+{"Body":{"stkCallback":{"MerchantRequestID":"6b35-466c-bec6-418f91c4479a209525428","CheckoutRequestID":"ws_CO_11052024144818770721850599","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================11-05-2024 11:49:42=================
+{"Body":{"stkCallback":{"MerchantRequestID":"4009-4581-b58e-7473a3062b6627233155","CheckoutRequestID":"ws_CO_11052024144923233721850599","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================11-05-2024 11:51:04=================
+{"Body":{"stkCallback":{"MerchantRequestID":"4009-4581-b58e-7473a3062b6627236820","CheckoutRequestID":"ws_CO_11052024145045690721850599","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================16-05-2024 08:41:19=================
+{"Body":{"stkCallback":{"MerchantRequestID":"4009-4581-b58e-7473a3062b6641781947","CheckoutRequestID":"ws_CO_16052024114052133725738295","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================16-05-2024 08:43:34=================
+{"Body":{"stkCallback":{"MerchantRequestID":"4009-4581-b58e-7473a3062b6641788100","CheckoutRequestID":"ws_CO_16052024114300654725738295","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================16-05-2024 08:44:28=================
+{"Body":{"stkCallback":{"MerchantRequestID":"71a3-408c-aa8b-258a16a355af2673115","CheckoutRequestID":"ws_CO_16052024114354690725738295","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================17-06-2024 16:31:11=================
+{"Body":{"stkCallback":{"MerchantRequestID":"4009-4581-b58e-7473a3062b66151931548","CheckoutRequestID":"ws_CO_17062024193109310758723189","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================28-06-2024 06:33:30=================
+{"Body":{"stkCallback":{"MerchantRequestID":"be47-4170-a29d-176591b44c288491064","CheckoutRequestID":"ws_CO_28062024093307195721850599","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================28-06-2024 06:40:38=================
+{"Body":{"stkCallback":{"MerchantRequestID":"6b35-466c-bec6-418f91c4479a331599346","CheckoutRequestID":"ws_CO_28062024094027854721850599","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================28-06-2024 07:39:40=================
+{"Body":{"stkCallback":{"MerchantRequestID":"8069-4333-aac7-c77e50a1a37813958488","CheckoutRequestID":"ws_CO_28062024103937587758723189","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================28-06-2024 07:40:09=================
+{"Body":{"stkCallback":{"MerchantRequestID":"be47-4170-a29d-176591b44c288616474","CheckoutRequestID":"ws_CO_28062024103936076714847288","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================28-06-2024 07:41:52=================
+{"Body":{"stkCallback":{"MerchantRequestID":"8069-4333-aac7-c77e50a1a37813962343","CheckoutRequestID":"ws_CO_28062024104137809721850599","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================28-06-2024 07:43:56=================
+{"Body":{"stkCallback":{"MerchantRequestID":"1a9f-4ee1-b033-23e08eb44e5d22763615","CheckoutRequestID":"ws_CO_28062024104353817758723189","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================28-06-2024 07:44:45=================
+{"Body":{"stkCallback":{"MerchantRequestID":"973c-445b-8cb7-7d67f34a211c187395789","CheckoutRequestID":"ws_CO_28062024104355002721850599","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================28-06-2024 07:45:12=================
+{"Body":{"stkCallback":{"MerchantRequestID":"8069-4333-aac7-c77e50a1a37813968218","CheckoutRequestID":"ws_CO_28062024104451918721850599","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================28-06-2024 07:55:21=================
+{"Body":{"stkCallback":{"MerchantRequestID":"b31f-4564-95fc-12ecddde605b332134933","CheckoutRequestID":"ws_CO_28062024105510387714847288","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================28-06-2024 08:00:42=================
+{"Body":{"stkCallback":{"MerchantRequestID":"be47-4170-a29d-176591b44c288656963","CheckoutRequestID":"ws_CO_28062024110032513714847288","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================28-06-2024 08:09:11=================
+{"Body":{"stkCallback":{"MerchantRequestID":"be47-4170-a29d-176591b44c288673748","CheckoutRequestID":"ws_CO_28062024110848275714847288","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================28-06-2024 09:29:34=================
+{"Body":{"stkCallback":{"MerchantRequestID":"6b35-466c-bec6-418f91c4479a331956242","CheckoutRequestID":"ws_CO_28062024122931808714847288","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================28-06-2024 09:46:18=================
+{"Body":{"stkCallback":{"MerchantRequestID":"1a9f-4ee1-b033-23e08eb44e5d23003045","CheckoutRequestID":"ws_CO_28062024124615930714847288","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================28-06-2024 09:46:49=================
+{"Body":{"stkCallback":{"MerchantRequestID":"6b35-466c-bec6-418f91c4479a331990852","CheckoutRequestID":"ws_CO_28062024124615812714847288","ResultCode":2001,"ResultDesc":"The initiator information is invalid."}}}
+
+=================01-07-2024 09:12:38=================
+{"Body":{"stkCallback":{"MerchantRequestID":"db57-40e1-af85-2424fab5a2e6340363215","CheckoutRequestID":"ws_CO_01072024121150290728752691","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================19-07-2024 18:33:56=================
+{"Body":{"stkCallback":{"MerchantRequestID":"3fec-4d4e-8899-f63434996274385154275","CheckoutRequestID":"ws_CO_19072024213341376741080386","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================20-07-2024 10:26:33=================
+{"Body":{"stkCallback":{"MerchantRequestID":"2766-4fba-b49a-c79072f32d7b1500212","CheckoutRequestID":"ws_CO_20072024132615147741197600","ResultCode":1,"ResultDesc":"The balance is insufficient for the transaction."}}}
+
+=================30-07-2024 08:37:46=================
+{"Body":{"stkCallback":{"MerchantRequestID":"0528-4964-bbde-4f38e64fe5f126095853","CheckoutRequestID":"ws_CO_30072024113743680741080386","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================31-07-2024 11:10:54=================
+{"Body":{"stkCallback":{"MerchantRequestID":"2766-4fba-b49a-c79072f32d7b28310275","CheckoutRequestID":"ws_CO_31072024141051912741080386","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================31-07-2024 11:14:58=================
+{"Body":{"stkCallback":{"MerchantRequestID":"b7ce-4622-9675-9520b1cedd5721369732","CheckoutRequestID":"ws_CO_31072024141455960784253662","ResultCode":2001,"ResultDesc":"The initiator information is invalid."}}}
+
+=================31-07-2024 11:16:10=================
+{"Body":{"stkCallback":{"MerchantRequestID":"4d94-4435-852d-74444a7fe48b21366397","CheckoutRequestID":"ws_CO_31072024141605097784253662","ResultCode":2001,"ResultDesc":"The initiator information is invalid."}}}
+
+=================31-07-2024 11:18:27=================
+{"Body":{"stkCallback":{"MerchantRequestID":"0528-4964-bbde-4f38e64fe5f128338124","CheckoutRequestID":"ws_CO_31072024141814164768374497","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================13-08-2024 11:20:40=================
+{"Body":{"stkCallback":{"MerchantRequestID":"c01d-43fe-967a-e1f71d81049d16988570","CheckoutRequestID":"ws_CO_13082024142009415722310358","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================13-08-2024 11:24:04=================
+{"Body":{"stkCallback":{"MerchantRequestID":"2a4a-467c-989e-6f5c5a331b4f56867938","CheckoutRequestID":"ws_CO_13082024142341794716066547","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================13-12-2024 06:48:52=================
+{"Body":{"stkCallback":{"MerchantRequestID":"b9a4-46c2-be40-dbba6e69270c45379997","CheckoutRequestID":"ws_CO_13122024094833882714948368","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================13-12-2024 07:28:11=================
+{"Body":{"stkCallback":{"MerchantRequestID":"6a86-453e-a95a-82e262aff71830016856","CheckoutRequestID":"ws_CO_13122024102800883721850599","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================31-12-2024 11:35:50=================
+{"Body":{"stkCallback":{"MerchantRequestID":"9c8b-4c67-971c-9b0270025fcc84907916","CheckoutRequestID":"ws_CO_31122024143521016722310358","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================31-12-2024 11:39:37=================
+{"Body":{"stkCallback":{"MerchantRequestID":"2188-4541-925d-996d30cd15a585251437","CheckoutRequestID":"ws_CO_31122024143932513722634027","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================03-01-2025 15:30:29=================
+{"Body":{"stkCallback":{"MerchantRequestID":"b9a4-46c2-be40-dbba6e69270c91751102","CheckoutRequestID":"ws_CO_03012025183025584721850599","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================03-01-2025 15:35:30=================
+{"Body":{"stkCallback":{"MerchantRequestID":"7203-4cd7-9d76-8389ad5b9a7257652041","CheckoutRequestID":"ws_CO_03012025183500078721850599","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================03-01-2025 15:42:44=================
+{"Body":{"stkCallback":{"MerchantRequestID":"486b-4336-91ac-cdd61fd99f3761962924","CheckoutRequestID":"ws_CO_03012025184213864721850599","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================03-01-2025 15:46:16=================
+{"Body":{"stkCallback":{"MerchantRequestID":"b9a4-46c2-be40-dbba6e69270c91780138","CheckoutRequestID":"ws_CO_03012025184547202721850599","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================03-01-2025 15:54:07=================
+{"Body":{"stkCallback":{"MerchantRequestID":"3aea-45f5-874c-5c6187e3ab1a4689948","CheckoutRequestID":"ws_CO_03012025185349505721850599","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================03-01-2025 16:03:03=================
+{"Body":{"stkCallback":{"MerchantRequestID":"7fee-4990-878a-7751d50b08b354670234","CheckoutRequestID":"ws_CO_03012025190232820721850599","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================03-01-2025 16:04:30=================
+{"Body":{"stkCallback":{"MerchantRequestID":"d5f6-4248-abac-c6b110aa939c54684571","CheckoutRequestID":"ws_CO_03012025190411445721850599","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================03-01-2025 16:05:07=================
+{"Body":{"stkCallback":{"MerchantRequestID":"d886-4ada-b1e8-dccb25dc73674685946","CheckoutRequestID":"ws_CO_03012025190457730721850599","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================03-01-2025 16:05:48=================
+{"Body":{"stkCallback":{"MerchantRequestID":"486b-4336-91ac-cdd61fd99f3762008813","CheckoutRequestID":"ws_CO_03012025190519839721850599","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================03-01-2025 16:08:03=================
+{"Body":{"stkCallback":{"MerchantRequestID":"486b-4336-91ac-cdd61fd99f3762013373","CheckoutRequestID":"ws_CO_03012025190733407721850599","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================03-01-2025 16:09:43=================
+{"Body":{"stkCallback":{"MerchantRequestID":"d5f6-4248-abac-c6b110aa939c54690885","CheckoutRequestID":"ws_CO_03012025190939742721850599","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================27-04-2025 16:57:01=================
+{"Body":{"stkCallback":{"MerchantRequestID":"921c-4fd5-852a-385e8bc05ccd3111865","CheckoutRequestID":"ws_CO_27042025195632225716066547","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================26-06-2025 17:04:13=================
+{"Body":{"stkCallback":{"MerchantRequestID":"a03b-4ebc-9bef-5b6f91c9aea410428378","CheckoutRequestID":"ws_CO_26062025200401128768374497","ResultCode":1032,"ResultDesc":"Request cancelled by user"}}}
+
+=================19-07-2025 13:20:00=================
+{"Body":{"stkCallback":{"MerchantRequestID":"b5b0-4729-b3f6-dee4120b318913217041","CheckoutRequestID":"ws_CO_1752931177078791917640","ResultCode":1037,"ResultDesc":"No response from user"}}}
+
+=================26-07-2025 18:32:38=================
+{"Body":{"stkCallback":{"MerchantRequestID":"34da-4b8e-9923-6e80c52ec63b18108021","CheckoutRequestID":"ws_CO_1753554751350714847288","ResultCode":1032,"ResultDesc":"Request Cancelled by user"}}}
+
+=================30-07-2025 10:39:40=================
+{"Body":{"stkCallback":{"MerchantRequestID":"7228-4892-98e9-497ad9c9a11a8785241","CheckoutRequestID":"ws_CO_1753871956346791917640","ResultCode":2001,"ResultDesc":"The initiator information is invalid."}}}
+
+=================30-07-2025 11:12:31=================
+{"Body":{"stkCallback":{"MerchantRequestID":"7228-4892-98e9-497ad9c9a11a8909857","CheckoutRequestID":"ws_CO_1753873952431791917640","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================30-07-2025 11:12:56=================
+{"Body":{"stkCallback":{"MerchantRequestID":"1b56-49df-88c5-017559b625028921193","CheckoutRequestID":"ws_CO_1753873952437791917640","ResultCode":1037,"ResultDesc":"No response from user"}}}
+
+=================02-08-2025 09:19:07=================
+{"Body":{"stkCallback":{"MerchantRequestID":"c983-44cf-9681-ab66372530a53368733","CheckoutRequestID":"ws_CO_1754126347855798730368","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================04-08-2025 14:30:50=================
+{"Body":{"stkCallback":{"MerchantRequestID":"5d77-4da7-b4b9-0b6fc07092fd5599209","CheckoutRequestID":"ws_CO_1754317832180768374497","ResultCode":1032,"ResultDesc":"Request Cancelled by user"}}}
+
+=================04-08-2025 14:32:49=================
+{"Body":{"stkCallback":{"MerchantRequestID":"4a0a-40ec-ae7e-ce8c11f3256b4107180","CheckoutRequestID":"ws_CO_1754317958876768374497","ResultCode":1032,"ResultDesc":"Request Cancelled by user"}}}
+
+=================04-08-2025 14:51:54=================
+{"Body":{"stkCallback":{"MerchantRequestID":"35d9-4bc7-aff6-c0248c80e4c65722790","CheckoutRequestID":"ws_CO_1754319108645768374497","ResultCode":1032,"ResultDesc":"Request Cancelled by user"}}}
+
+=================05-08-2025 11:33:59=================
+{"Body":{"stkCallback":{"MerchantRequestID":"ee68-49e6-bc4a-b05c865e0db65131017","CheckoutRequestID":"ws_CO_1754393615273768374497","ResultCode":1037,"ResultDesc":"No response from user"}}}
+
+=================06-08-2025 11:45:04=================
+{"Body":{"stkCallback":{"MerchantRequestID":"59d5-4d06-be2e-1e850e5071fa9719659","CheckoutRequestID":"ws_CO_060820251444504768374497","ResultCode":1032,"ResultDesc":"Request Cancelled by user"}}}
+
+=================08-08-2025 09:37:40=================
+{"Body":{"stkCallback":{"MerchantRequestID":"57d7-45cd-87b1-39caf73bbacd1634866","CheckoutRequestID":"ws_CO_080820251237161768374497","ResultCode":1037,"ResultDesc":"No response from user"}}}
+
+=================08-08-2025 09:38:13=================
+{"Body":{"stkCallback":{"MerchantRequestID":"59d5-4d06-be2e-1e850e5071fa16246553","CheckoutRequestID":"ws_CO_080820251238092768374497","ResultCode":1032,"ResultDesc":"Request Cancelled by user"}}}
+
+=================08-08-2025 11:01:10=================
+{"Body":{"stkCallback":{"MerchantRequestID":"57d7-45cd-87b1-39caf73bbacd1711830","CheckoutRequestID":"ws_CO_080820251401034768374497","ResultCode":1032,"ResultDesc":"Request Cancelled by user"}}}
+
+=================08-08-2025 11:02:32=================
+{"Body":{"stkCallback":{"MerchantRequestID":"59d5-4d06-be2e-1e850e5071fa16459472","CheckoutRequestID":"ws_CO_080820251402287768374497","ResultCode":1032,"ResultDesc":"Request Cancelled by user"}}}
+
+=================08-08-2025 12:54:07=================
+{"Body":{"stkCallback":{"MerchantRequestID":"3db5-4e7d-8a3a-93afe5fb0cba1822546","CheckoutRequestID":"ws_CO_080820251554025768374497","ResultCode":1032,"ResultDesc":"Request Cancelled by user"}}}
+
+=================08-08-2025 13:07:39=================
+{"Body":{"stkCallback":{"MerchantRequestID":"2bfe-41e6-baf4-d502d7c30bc2688573","CheckoutRequestID":"ws_CO_080820251607377768374497","ResultCode":1032,"ResultDesc":"Request Cancelled by user"}}}
+
+=================08-08-2025 13:10:48=================
+{"Body":{"stkCallback":{"MerchantRequestID":"4627-416b-be88-d3fb9f3c728e11749106","CheckoutRequestID":"ws_CO_080820251610254768374497","ResultCode":1037,"ResultDesc":"No response from user"}}}
+
+=================21-08-2025 06:26:14=================
+{"Body":{"stkCallback":{"MerchantRequestID":"a3d4-4a7f-808b-26437eddd73c1883598","CheckoutRequestID":"ws_CO_210820250926124738138180","ResultCode":2001,"ResultDesc":"The initiator information is invalid."}}}
+
+=================21-08-2025 06:34:19=================
+{"Body":{"stkCallback":{"MerchantRequestID":"8a33-4fbf-85a7-1ea5320ac30d438706","CheckoutRequestID":"ws_CO_210820250934042714847288","ResultCode":1032,"ResultDesc":"Request Cancelled by user"}}}
+
+=================21-08-2025 11:17:22=================
+{"Body":{"stkCallback":{"MerchantRequestID":"ff8c-4ff6-8add-1c6c699914503799523","CheckoutRequestID":"ws_CO_210820251417215705626926","ResultCode":2001,"ResultDesc":"The initiator information is invalid."}}}
+
+=================21-08-2025 11:17:22=================
+{"Body":{"stkCallback":{"MerchantRequestID":"4b4e-450f-89bd-5be5d6633c0a5938933","CheckoutRequestID":"ws_CO_210820251417206705626926","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================21-08-2025 11:17:45=================
+{"Body":{"stkCallback":{"MerchantRequestID":"4b4e-450f-89bd-5be5d6633c0a5938855","CheckoutRequestID":"ws_CO_210820251417190705626926","ResultCode":1037,"ResultDesc":"No response from user"}}}
+
+=================21-08-2025 11:23:36=================
+{"Body":{"stkCallback":{"MerchantRequestID":"4b4e-450f-89bd-5be5d6633c0a5954779","CheckoutRequestID":"ws_CO_210820251423350705626926","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================21-08-2025 11:23:59=================
+{"Body":{"stkCallback":{"MerchantRequestID":"8a33-4fbf-85a7-1ea5320ac30d1144933","CheckoutRequestID":"ws_CO_210820251423340705626926","ResultCode":1037,"ResultDesc":"No response from user"}}}
+
+=================21-08-2025 11:25:27=================
+{"Body":{"stkCallback":{"MerchantRequestID":"6a2c-4976-a98f-691b8086d62b1329621","CheckoutRequestID":"ws_CO_210820251425118708284522","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================21-08-2025 13:40:09=================
+{"Body":{"stkCallback":{"MerchantRequestID":"11d6-4916-9f0f-4f464f73c51c793913","CheckoutRequestID":"ws_CO_210820251640046719825200","ResultCode":1032,"ResultDesc":"Request Cancelled by user"}}}
+
+=================21-08-2025 13:42:14=================
+{"Body":{"stkCallback":{"MerchantRequestID":"ca22-4728-b0c9-1e36b5adeee123035806","CheckoutRequestID":"ws_CO_210820251642060719825200","ResultCode":1032,"ResultDesc":"Request Cancelled by user"}}}
+
+=================21-08-2025 17:38:59=================
+{"Body":{"stkCallback":{"MerchantRequestID":"f373-48f0-8696-f5c35e1b0dc623923717","CheckoutRequestID":"ws_CO_210820252038593717963890","ResultCode":1032,"ResultDesc":"Request Cancelled by user"}}}
+
+=================21-08-2025 18:15:15=================
+{"Body":{"stkCallback":{"MerchantRequestID":"ff8c-4ff6-8add-1c6c699914505115886","CheckoutRequestID":"ws_CO_210820252114550795634966","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached"}}}
+
+=================22-08-2025 04:35:32=================
+{"Body":{"stkCallback":{"MerchantRequestID":"4b4e-450f-89bd-5be5d6633c0a8047531","CheckoutRequestID":"ws_CO_220820250735218768374497","ResultCode":1032,"ResultDesc":"Request Cancelled by user."}}}
+
+=================22-08-2025 04:44:42=================
+{"Body":{"stkCallback":{"MerchantRequestID":"09a7-40b4-8fc8-6c15e9593a663254379","CheckoutRequestID":"ws_CO_220820250744338768374497","ResultCode":1032,"ResultDesc":"Request Cancelled by user."}}}
+
+=================22-08-2025 05:03:57=================
+{"Body":{"stkCallback":{"MerchantRequestID":"a3d4-4a7f-808b-26437eddd73c2958667","CheckoutRequestID":"ws_CO_220820250803490768374497","ResultCode":1032,"ResultDesc":"Request Cancelled by user."}}}
+
+=================28-08-2025 15:24:54=================
+{"Body":{"stkCallback":{"MerchantRequestID":"70c8-4d6f-8df1-401126582e3c4030771","CheckoutRequestID":"ws_CO_280820251824289724720330","ResultCode":1032,"ResultDesc":"Request Cancelled by user."}}}
+
+=================28-08-2025 16:53:56=================
+{"Body":{"stkCallback":{"MerchantRequestID":"1f75-45e9-adcc-c81c84f89c7123096456","CheckoutRequestID":"ws_CO_280820251953427768374497","ResultCode":1032,"ResultDesc":"Request Cancelled by user."}}}
+
+=================28-08-2025 16:54:26=================
+{"Body":{"stkCallback":{"MerchantRequestID":"7f36-4ee0-996d-73f00833dc0513490730","CheckoutRequestID":"ws_CO_280820251954189768374497","ResultCode":1032,"ResultDesc":"Request Cancelled by user."}}}
+
+=================28-08-2025 16:56:27=================
+{"Body":{"stkCallback":{"MerchantRequestID":"1f75-45e9-adcc-c81c84f89c7123106076","CheckoutRequestID":"ws_CO_280820251956242768374497","ResultCode":1032,"ResultDesc":"Request Cancelled by user."}}}
+
+=================29-08-2025 15:34:30=================
+{"Body":{"stkCallback":{"MerchantRequestID":"8a33-4fbf-85a7-1ea5320ac30d20528416","CheckoutRequestID":"ws_CO_290820251834067708118570","ResultCode":1037,"ResultDesc":"No response from user."}}}
+
+=================29-08-2025 16:06:33=================
+{"Body":{"stkCallback":{"MerchantRequestID":"52a9-4da9-bbed-1b42c67f864a1071939","CheckoutRequestID":"ws_CO_290820251906336708118570","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached."}}}
+
+=================01-09-2025 12:55:07=================
+{"Body":{"stkCallback":{"MerchantRequestID":"52a9-4da9-bbed-1b42c67f864a8256094","CheckoutRequestID":"ws_CO_010920251554589112061430","ResultCode":2001,"ResultDesc":"The initiator information is invalid."}}}
+
+=================30-09-2025 11:51:48=================
+{"Body":{"stkCallback":{"MerchantRequestID":"cd75-4b30-9feb-5474c396952d6119841","CheckoutRequestID":"ws_CO_30092025145142704768374497","ResultCode":1032,"ResultDesc":"Request Cancelled by user."}}}
+
+=================30-10-2025 16:19:48=================
+{"Body":{"stkCallback":{"MerchantRequestID":"f2c9-4744-9cfb-d4161404a58910246","CheckoutRequestID":"ws_CO_30102025191919001708969423","ResultCode":1032,"ResultDesc":"Request Cancelled by user."}}}
+
+=================21-11-2025 08:07:19=================
+{"Body":{"stkCallback":{"MerchantRequestID":"9d96-4de8-9cf5-be6de59ccc958408100","CheckoutRequestID":"ws_CO_21112025110656599722560161","ResultCode":1032,"ResultDesc":"Request Cancelled by user."}}}
+
+=================23-07-2026 05:43:36=================
+{"Body":{"stkCallback":{"MerchantRequestID":"335c-40c1-816f-99d3cf39d312627595","CheckoutRequestID":"ws_CO_23072026084309806746963268","ResultCode":1037,"ResultDesc":"No response from user."}}}
+
+=================24-07-2026 09:54:13=================
+{"Body":{"stkCallback":{"MerchantRequestID":"1e7f-4ccd-8d42-170b25ecc2052438502","CheckoutRequestID":"ws_CO_24072026125345842746963268","ResultCode":1037,"ResultDesc":"No response from user."}}}
+
+=================31-07-2026 10:49:33=================
+{"Body":{"stkCallback":{"MerchantRequestID":"e6f5-4b3d-93ed-bb868f4972bd4211317","CheckoutRequestID":"ws_CO_31072026134917957746963268","ResultCode":1032,"ResultDesc":"Request Cancelled by user."}}}
